@@ -1,5 +1,6 @@
 ## CYOAP Wiki
 * <a href="https://github.com/n7484443/cyoap_flutter/wiki">CYOAP란?</a>
+* <a href="https://github.com/n7484443/cyoap_flutter/https://github.com/n7484443/cyoap_flutter/blob/main/CHANGELOG.md">업데이트 로그</a>
 
 ## CYOAP 시작하기
 * <a href="https://github.com/n7484443/cyoap_flutter/wiki/시작하기">시작하기</a>
