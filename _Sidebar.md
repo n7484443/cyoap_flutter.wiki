@@ -1,7 +1,5 @@
 <h2>CYOAP</h2>
 
-***
-
 * 시작하기
   * <a href="https://github.com/n7484443/cyoap_flutter/wiki/간단한 예제로 배워보는 CYOAP">간단한 예제로 배워보는 CYOAP</a>
 
