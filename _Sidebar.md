@@ -14,3 +14,6 @@
 * <a href="https://github.com/n7484443/cyoap_flutter/wiki/CYOAP Script">CYOAP Script란?</a>
 * <a href="https://github.com/n7484443/cyoap_flutter/wiki/문법">문법</a>
 * <a href="https://github.com/n7484443/cyoap_flutter/wiki/함수">함수</a>
+
+## 기타
+* <a href="https://github.com/n7484443/cyoap_flutter/wiki/다른사람들에게 배포하기">다른사람들에게 배포하기</a>
