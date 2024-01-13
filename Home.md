@@ -1,6 +1,6 @@
 CYOAP는 CYOA Player로, Interactive CYOA를 만들 수 있는 툴입니다.
 
-[Interactive Cyoa Creater](https://intcyoacreator.onrender.com/) 에 영감을 받아 시작하게 된 프로젝트입니다.
+[Interactive CYOA Creater](https://intcyoacreator.onrender.com/) 에 영감을 받아 시작하게 된 프로젝트입니다.
 
 ## 특징
 * 오픈소스
