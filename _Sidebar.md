@@ -4,8 +4,7 @@
 시작하기
 </summary>
 <ui>
-<li><a href="https://github.com/n7484443/cyoap_flutter/wiki/Play 화면">Play 화면</a></li>
-<li><a href="https://github.com/n7484443/cyoap_flutter/wiki/Make 화면">Make 화면</a></li>
+<li><a href="https://github.com/n7484443/cyoap_flutter/wiki/첫 화면">첫 화면</a></li>
 <li><a href="https://github.com/n7484443/cyoap_flutter/wiki/간단한 예제로 배워보는 CYOAP">간단한 예제로 배워보는 CYOAP</a></li>
 </ui>
 </details>
