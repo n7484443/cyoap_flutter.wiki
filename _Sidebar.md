@@ -21,6 +21,7 @@
 
 ## 기타
 * <a href="https://github.com/n7484443/cyoap_flutter/wiki/CYOAP 프로젝트 구조">CYOAP 프로젝트 구조</a>
+* <a href="https://github.com/n7484443/cyoap_flutter/wiki/ICC 프로젝트에서 불러오기">ICC 프로젝트에서 불러오기</a>
 * <a href="https://github.com/n7484443/cyoap_flutter/wiki/다른사람들에게 공개하기">다른사람들에게 공개하기</a>
   * <a href="https://github.com/n7484443/cyoap_flutter/wiki/Zip으로 공개">Zip으로 공개</a>
   * <a href="https://github.com/n7484443/cyoap_flutter/wiki/웹호스팅 서버 이용하기">웹호스팅 서버 이용하기</a>
